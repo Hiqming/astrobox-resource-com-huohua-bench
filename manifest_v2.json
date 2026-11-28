@@ -1,0 +1,97 @@
+{
+  "item": {
+    "id": "com.huohua.bench",
+    "restype": "quick_app",
+    "name": "人类极限测试",
+    "description": "一款为大脑能力测试合集：18 项认知与反应小游戏，覆盖反应速度、记忆力、专注力、手眼协调等维度，看看自己离「人类极限」还有多远。\n\n游戏包含18 个玩法：\n1. 反应测试\n2. 数字记忆\n3. 黑猩猩测试\n4. 打字测试\n5. 视觉记忆\n6. 瞄准测试\n7. 色觉测试\n8. 斯特鲁普\n9. 词汇记忆\n10. 序列记忆\n11. 运气测试\n12. 手速测试\n13. 时间感知测试\n14. 手眼协调测试\n15. 计算能力测试\n16. 舒尔特方格\n17. 动态视力测试\n18. 持续注意力",
+    "preview": [
+      "media/xiaomi_band_10-2026-11-28-22-56-16.png",
+      "media/xiaomi_band_10-2026-11-28-22-56-41.png",
+      "media/xiaomi_band_10-2026-11-28-22-58-43.png",
+      "media/xiaomi_band_10-2026-11-28-22-59-00.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-52-58.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-53-14.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-53-21.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-53-31.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-53-37.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-54-19.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-54-36.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-54-48.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-55-21.png",
+      "media/xiaomi_band_pro_hg-2026-11-28-22-55-29.png",
+      "media/xiaomi_band_10-2026-11-28-22-55-54.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/fba8e9f448af18d5b1b06f404604537a.jpg",
+    "author": [
+      {
+        "name": "HiXiaomi",
+        "bindABAccount": true
+      },
+      {
+        "name": "火花FireFlower",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电主页",
+      "url": "https://ifdian.net/a/FireFlower",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huohua.bench.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
